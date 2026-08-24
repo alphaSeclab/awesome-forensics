@@ -1009,3 +1009,5 @@
 
 # 贡献
 内容为系统自动导出, 有任何问题请提issue
+
+- [DECEPTRIX](https://github.com/narain-karti/DECEPTRIX) - Multi-modal AI video forensic platform featuring Bayesian evidentiary fusion across ViT patch analysis, 2D-DCT spectral energy, MediaPipe landmark jitter, and HMAC-SHA256 attested PDF dossiers.
